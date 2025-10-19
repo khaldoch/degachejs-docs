@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 245, 245, 245;
+}
+
+.dark {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 0, 0, 0;
+  --background-end-rgb: 20, 20, 20;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
+@layer base {
+  h1 {
+    @apply text-4xl font-bold mb-6;
+  }
+  h2 {
+    @apply text-3xl font-bold mb-4 mt-8;
+  }
+  h3 {
+    @apply text-2xl font-bold mb-3 mt-6;
+  }
+  h4 {
+    @apply text-xl font-bold mb-2 mt-4;
+  }
+  p {
+    @apply mb-4;
+  }
+  ul {
+    @apply list-disc pl-6 mb-4;
+  }
+  ol {
+    @apply list-decimal pl-6 mb-4;
+  }
+  a {
+    @apply text-primary hover:text-primary-700 transition-colors;
+  }
+  pre {
+    @apply rounded-lg p-4 mb-4 overflow-x-auto;
+  }
+  code {
+    @apply font-mono text-sm;
+  }
+}
